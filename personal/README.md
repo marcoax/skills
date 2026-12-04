@@ -16,6 +16,8 @@ Selected folders replace `personal/<skill>/` in full, or `personal/teach-english
 | [add-recap](teach-english/add-recap/SKILL.md) | Builds a review quiz from existing teach-english lessons. |
 | [blazor-localization](blazor-localization/SKILL.md) | Automates localization for Blazor Razor files (AF project). |
 | [eracms-admin-module](eracms-admin-module/SKILL.md) | Creates a config-driven CRUD module for the eraCms admin panel. |
+| [eracms-implement-spec](eracms-implement-spec/SKILL.md) | Implements an eraCms ticket or bounded spec with verification and review metadata. |
 | [md-to-blog-html](md-to-blog-html/SKILL.md) | Converts a Markdown article to the HTML format used by the Magutti blog. |
 | [php-tdd-workflow](php-tdd-workflow/SKILL.md) | Structured PHP/Laravel implementation workflow with TDD. |
 | [technical-debt-manager-php-laravel](technical-debt-manager-php-laravel/SKILL.md) | Technical debt analyst for PHP/Laravel: code health, maintainability, refactoring planning. |
+| [test-behavior](test-behavior/SKILL.md) | Reviews eraCms tests as KEEP, REWRITE, or DELETE. |
